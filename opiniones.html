@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-Js+jef1ecD3uLIn+9mL8BLmTx+JEgByNN7l8w6ePH8Q='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://aldea.aldea.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'none'; worker-src 'none'"><!-- csp-aldea -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-EJnUQX5M9x0buQRxQulaIrKiqse9t39/S6Wbux2/+u8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://aldea.aldea.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'none'; worker-src 'none'"><!-- csp-aldea -->
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,8 +9,8 @@
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>ALDEA · Opiniones</title>
-<meta name="description" content="Opiniones de usuarios reales de ALDEA: solo se pueden dejar desde la app activada.">
+<title>Kuidi · Opiniones</title>
+<meta name="description" content="Opiniones de usuarios reales de Kuidi: solo se pueden dejar desde la app activada.">
 <meta name="theme-color" content="#12151b">
 <style>
   :root { --bg: #12151b; --bg2: #1e2430; --tarjeta: #1a1d24; --borde: #2a2d36; --texto: #f0f1f4; --gris: #9a9aa5; --azul: #4a90d9; --oro: #f5b301; }
@@ -111,7 +111,7 @@
 </head>
 <body>
 <nav class="menu-sup" aria-label="Menú principal"><!-- menu-web -->
-  <a class="marca" href="index.html">ALDEA</a>
+  <a class="marca" href="index.html">Kuidi</a>
   <a href="manual/index.html">📖 Manual</a>
   <a href="novedades.html">✨ Novedades</a>
   <a href="privacidad.html">🔒 Privacidad</a>
@@ -122,13 +122,13 @@
 </nav><!-- /menu-web -->
 <main>
   <h1>⭐ Opiniones</h1>
-  <p class="sub">De personas que usan ALDEA. Solo se pueden dejar desde la propia app.</p>
+  <p class="sub">De personas que usan Kuidi. Solo se pueden dejar desde la propia app.</p>
   <div id="resumen"></div>
   <div id="lista"><p class="sub">Cargando opiniones…</p></div>
 
   <section class="nota">
     <h2>Cómo sabemos que son de usuarios reales</h2>
-    <p>Las opiniones solo se pueden escribir desde ALDEA ya activada (<b>Ayuda y contacto › Dejar mi opinión</b>), y
+    <p>Las opiniones solo se pueden escribir desde Kuidi ya activada (<b>Ayuda y contacto › Dejar mi opinión</b>), y
       cada móvil puede dejar una. El servidor comprueba la firma de activación del móvil, así que no se pueden enviar
       desde fuera de la app.</p>
     <p>El autor las lee antes de publicarlas para quitar insultos, datos personales o publicidad, <b>no por si son buenas
@@ -136,7 +136,7 @@
       Quien opina puede cambiarla o retirarla cuando quiera desde la app.</p>
   </section>
 
-  <footer>ALDEA · © VicH. · <a href="index.html">Inicio</a> · <a href="privacidad.html">Privacidad</a> ·
+  <footer>Kuidi · © VicH. · <a href="index.html">Inicio</a> · <a href="privacidad.html">Privacidad</a> ·
     <a href="terminos.html">Términos de uso</a></footer>
 </main>
 <script>
@@ -155,7 +155,7 @@
   fetch(API, { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
     lista.textContent = '';
     if (!d.total) {
-      lista.appendChild(el('p', 'sub', 'Aún no hay opiniones publicadas. ¿Usas ALDEA? Deja la tuya en Ayuda y contacto › Dejar mi opinión.'));
+      lista.appendChild(el('p', 'sub', 'Aún no hay opiniones publicadas. ¿Usas Kuidi? Deja la tuya en Ayuda y contacto › Dejar mi opinión.'));
       return;
     }
     var m = el('div', 'media');
@@ -185,6 +185,6 @@
   });
 })();
 </script>
-<!-- flota-desc --><a class="flota-desc" href="https://github.com/Victorh2p3/aldea-actualizaciones/releases/download/v3.78/ALDEA-3.78.apk" aria-label="Descargar ALDEA 3.78 para Android">⬇ Descargar ALDEA <small>3.78</small></a><!-- /flota-desc -->
+<!-- flota-desc --><a class="flota-desc" href="https://github.com/Victorh2p3/aldea-actualizaciones/releases/download/v3.79/ALDEA-3.79.apk" aria-label="Descargar Kuidi 3.79 para Android">⬇ Descargar Kuidi <small>3.79</small></a><!-- /flota-desc -->
 </body>
 </html>
