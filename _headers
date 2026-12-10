@@ -1,6 +1,6 @@
 # Cabeceras de seguridad para Cloudflare (GitHub Pages ignora este archivo; allí vale el <meta> CSP). Generado por promo/web_seguridad.py.
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-EJnUQX5M9x0buQRxQulaIrKiqse9t39/S6Wbux2/+u8=' 'sha256-bQ8dqOQ36PuxZvfXGj5jTniT+zmbcZlRRl4tZp4QDc0=' 'sha256-bmUilW2ANAwsBObmnbGoK/i0rH9zYymqFOqPrwqXQfU=' 'sha256-v5MCRVgwcRBd8P1re6NBRsiDU+tj+HbXhGhyqxsxGhI='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://aldea.aldea.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'none'; worker-src 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-94yrfcJLAl9N0RT1dCAKLLK/DVdcrJcQxXQUUouDSM8=' 'sha256-EJnUQX5M9x0buQRxQulaIrKiqse9t39/S6Wbux2/+u8=' 'sha256-bQ8dqOQ36PuxZvfXGj5jTniT+zmbcZlRRl4tZp4QDc0=' 'sha256-saJj9j559yzN0zkqiXUo0JkHnAIfCan3ztmxgjpT9A8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self' https://aldea.aldea.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'none'; worker-src 'none'; frame-ancestors 'none'
   Strict-Transport-Security: max-age=63072000; includeSubDomains
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
